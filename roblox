@@ -1,0 +1,3 @@
+script_key = "668it9w6cwi1mikhhc13lzzg"
+
+loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/8afed3c58044116e2808059214b7c30a554366a185ed8821b888de08d5e50a1d.lua"))()
